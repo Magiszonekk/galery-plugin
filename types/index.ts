@@ -1,5 +1,3 @@
-import type { DiscodrivePlugin } from "@discordrive/plugin-sdk";
-
 interface GalleryItem {
     id: string;
     fileId: string;
